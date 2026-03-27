@@ -1,0 +1,53 @@
+NameError                                 Traceback (most recent call last)
+Cell In[6], line 3
+      1 # Матрица ошибок для логистической регрессии
+      2 plt.figure(figsize=(8, 6))
+----> 3 cm = confusion_matrix(y_test, log_pred)
+      4 sns.heatmap(cm, annot=True, fmt='d', cmap='Blues', 
+      5             xticklabels=sorted(y.unique()), yticklabels=sorted(y.unique()))
+      6 plt.title('Матрица ошибок - Логистическая регрессия')
+
+NameError: name 'log_pred' is not defined
+
+C:\Users\ziler\AppData\Local\Temp\ipykernel_18008\1797928594.py:3: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.barplot(data=feature_importance.head(10), x='Важность', y='Признак', palette='viridis')
+
+---------------------------------------------------------------------------
+NameError                                 Traceback (most recent call last)
+Cell In[19], line 6
+      2 print("СРАВНЕНИЕ ВСЕХ МОДЕЛЕЙ")
+      3 print("="*60)
+      5 all_metrics = pd.DataFrame([
+----> 6     log_metrics,
+      7     dt_metrics,
+      8     rf_metrics,
+      9     bagging_metrics,
+     10     ada_metrics,
+     11     gb_metrics,
+     12     stacking_metrics
+     13 ])
+     15 # Сортировка по Accuracy
+     16 all_metrics = all_metrics.sort_values('Accuracy', ascending=False)
+
+NameError: name 'log_metrics' is not defined
+
+C:\Users\ziler\AppData\Local\Temp\ipykernel_11088\3236773883.py:4: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.barplot(data=f_scores.head(10), x='F-статистика', y='Признак', ax=axes[0], palette='Blues_d')
+C:\Users\ziler\AppData\Local\Temp\ipykernel_11088\3236773883.py:8: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.barplot(data=mi_df.head(10), x='Mutual Information', y='Признак', ax=axes[1], palette='Greens_d')
+
+C:\Users\ziler\AppData\Local\Temp\ipykernel_2988\658985262.py:3: FutureWarning: 
+
+Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
+
+  sns.violinplot(x='price_range', y='ram', data=df, palette='Set2')
+

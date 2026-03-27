@@ -1,0 +1,171 @@
+1.	Тема: «Разработка программного продукт бота для определения сорта стекла»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/uciml/glass 
+2.	Тема: «Разработка программного продукт бота для классификации вин»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/nareshbhat/wine-quality-binary-classification
+3.	Тема: «Разработка программного продукт бота для классификации грибов»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/uciml/mushroom-classification
+4.	Тема: «Разработка программного продукт бота для классификации автомобилей»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/toramky/automobile-dataset
+5.	Тема: «Разработка программного продукт бота для классификации доходов»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/lodetomasi1995/income-classification
+6.	Тема: «Разработка программного продукт бота для прогнозирования наличия болезни сердца»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/ronitf/heart-disease-uci
+
+7.	Тема: «Разработка программного продукт бота для классификации получателей кредита»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/ajay1735/hmeq-data
+8.	Тема: «Разработка программного продукт бота для определения класса животных по признакам»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/uciml/zoo-animal-classification?select=zoo.csv
+9.	Тема: «Разработка программного продукт бота для определения класса лекарств»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/prathamtripathi/drug-classification?select=drug200.csv
+10.	Тема: «Разработка программного продукт бота для определения пола»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/hb20007/gender-classification?select=Transformed+Data+Set+-+Sheet1.csv
+11.	Тема: «Разработка программного продукт бота для прогнозирования цен на мобильный телефон»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/iabhishekofficial/mobile-price-classification?select=test.csv
+12.	Тема: «Разработка программного продукт бота для прогнозирования годового дохода человека»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/lodetomasi1995/income-classification?select=income_evaluation.csv
+13.	Тема: «Разработка программного продукт бота для прогнозирования классификации дефолта по кредиту»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/yasserh/loan-default-dataset?select=Loan_Default.csv
+14.	Тема: «Создание модели машинного обучения для предсказания дождя в Австралии»
+Исходные данные загрузить из репозитория Kaggle: https://www.kaggle.com/datasets/jsphyg/weather-dataset-rattle-package
+15.	Тема: «Создание модели машинного обучения для классификации рака молочной железы»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/yasserh/breast-cancer-dataset
+16.	Тема: «Создание модели машинного обучения для прогнозирование сердечной недостаточности»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction
+17.	Тема: «Создание модели машинного обучения для прогнозирования доходов»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/mastmustu/income
+18.	Тема: «Создание модели машинного обучения для классификации сердцебиений на ЭКГ»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/shayanfazeli/heartbeat
+19.	Тема: «Создание модели машинного обучения для классификации покемонов»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/rounakbanik/pokemon
+20.	Тема: «Создание модели машинного обучения для классификации неисполнения по кредиту»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/yasserh/loan-default-dataset
+21.	Тема: «Создание модели машинного обучения для прогнозирование финансового кризиса»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/shebrahimi/financial-distress
+22.	Тема: «Создание модели машинного обучения для прогнозирования отмены или задержки вылета»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/threnjen/2019-airline-delays-and-cancellations
+23.	Тема: «Создание модели машинного обучения для прогнозирования индекса массы тела»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/yasserh/bmidataset
+24.	Тема: «Создание модели машинного обучения для прогнозирования сердечной недостаточности»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/yasserh/heart-disease-dataset
+25.	Тема: «Создание модели машинного обучения для предсказания наличия коронавируса»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/iamhungundji/covid19-symptoms-checker
+26.	Тема: «Создание модели машинного обучения для классификация кредитов в Германии»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/uciml/german-credit
+27.	Тема: «Создание модели машинного обучения для классификации коммерческих перевозок» 
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/kukuroo3/ecommerce-shipping-data-competition-form
+28.	Тема: «Создание модели машинного обучения для прогнозирования производительности труда работников швейной промышленности»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/ishadss/productivity-prediction-of-garment-employees
+29.	Тема: «Создание модели машинного обучения для классификации выносливости человека»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/kukuroo3/body-performance-data
+30.	Тема: «Создание модели машинного обучения для определения качестве воздуха для классификации ADL»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/saurabhshahane/adl-classification
+31.	Тема: «Создание модели машинного обучения для обнаружения мошенничества с кредитными картами»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/code/pierra/credit-card-dataset-svm-classification/data
+32.	Тема: «Создание модели машинного обучения для классификации музыкальных жанров»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/andradaolteanu/gtzan-dataset-music-genre-classification
+33.	Тема: «Создание модели машинного обучения для гендерной классификации»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/elakiricoder/gender-classification-dataset
+34.	Тема: «Создание модели машинного обучения для классификации спама по электронной почте»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/balaka18/email-spam-classification-dataset-csv 
+35.	Тема: «Создание модели машинного обучения для прогнозирования сердечного приступа»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/rashikrahmanpritom/heart-attack-analysis-prediction-dataset
+36.	Тема: «Создание модели машинного обучения для прогнозирования выдачи банковского срочного депозита»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/rashmiranu/banking-dataset-classification
+37.	Тема: «Создание модели машинного обучения для классификации почвенного покрова»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/balraj98/deepglobe-land-cover-classification-dataset
+
+38.	Тема: «Создание модели машинного обучения для классификации состояния глаз ЭЭГ»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/robikscube/eye-state-classification-eeg-dataset?select=EEG_Eye_State_Classification.csv
+
+39.	Тема: «Создание модели машинного обучения для классификации должностей»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/HRAnalyticRepository/job-classification-dataset
+
+40.	Тема: «Создание модели машинного обучения для классификации мигрени»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/weinoose/migraine-classification
+41.	Тема: «Создание модели машинного обучения для классификации аритмий на ЭКГ»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/sadmansakib7/ecg-arrhythmia-classification-dataset?select=MIT-BIH+Arrhythmia+Database.csv
+
+42.	Тема: «Создание модели машинного обучения для предсказания типа звезд»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/deepu1109/star-dataset?select=6+class+csv.csv
+43.	Тема: «Создание модели машинного обучения для определения качества воды»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/mssmartypants/water-quality
+44.	Тема: «Создание модели машинного обучения для определения поведения клиента»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/denisadutca/customer-behaviour
+45.	Тема: «Создание модели машинного обучения для прогнозирования инсульта»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset
+46.	Тема: «Создание модели машинного обучения для классификации видов риса»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/mssmartypants/rice-type-classification
+
+47.	Тема: «Создание модели машинного обучения для классификации качества электроэнергии»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/aswarthnarayanacv/power-quality-distribution-dataset-2?select=outputTest.csv
+
+48.	Тема: «Создание модели машинного обучения для классификации животных зоопарка»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/agajorte/zoo-animals-extended-dataset
+
+49.	Тема: «Создание модели машинного обучения для классификации набора данных по белкам»
+Исходные данные загрузить из репозитория Kaggle:  https://www.kaggle.com/datasets/rafay12/anti-freeze-protein-classification
+
+50. Определение сорта стекла
+http://archive.ics.uci.edu/ml/datasets/Glass+Identification 
+51. Классификация вин
+http://archive.ics.uci.edu/ml/datasets/Wine
+52. Классификация грибов
+http://archive.ics.uci.edu/ml/datasets/Mushroom 
+ 53. Классификация автомобилей
+http://archive.ics.uci.edu/ml/datasets/Automobile
+54. Определение качества вина
+http://archive.ics.uci.edu/ml/datasets/Wine+Quality
+55. Оценка автомобилей
+http://archive.ics.uci.edu/ml/datasets/Car+Evaluation
+56. Диагностика заболеваний печени
+http://archive.ics.uci.edu/ml/datasets/Liver+Disorders
+57. Классификация получателей кредита
+http://archive.ics.uci.edu/ml/datasets/Statlog+%28German+Credit+Data%29
+58. Классификация пациентов-сердечников
+http://archive.ics.uci.edu/ml/datasets/Echocardiogram
+59. Определение пациентов, которые успешно проходят послеоперационную реабилитацию
+http://archive.ics.uci.edu/ml/datasets/Post-Operative+Patient
+ 
+60. Классификация окончания игры в крестики нолики
+ http://archive.ics.uci.edu/ml/datasets/Tic-Tac-Toe+Endgame
+61. Определение класса животных (птица, рептилия, рыба и т.п.) по признакам
+http://archive.ics.uci.edu/ml/datasets/Zoo
+62. Диагностика заболеваний кожи (дерматология)
+http://archive.ics.uci.edu/ml/datasets/Dermatology
+63. Классификация семей при устройстве в детский сад
+http://archive.ics.uci.edu/ml/datasets/Nursery
+64. Оценка качества работы ассистентов преподавателей
+http://archive.ics.uci.edu/ml/datasets/Teaching+Assistant+Evaluation
+65. Классификация анкет на выдачу кредитной карточки
+http://archive.ics.uci.edu/ml/datasets/Statlog+%28Australian+Credit+Approval%29
+66. Диагностика гепатита
+http://archive.ics.uci.edu/ml/datasets/Hepatitis
+67.  Диагностирование "коликов" (резкая боль в желудке) у лошадей
+http://archive.ics.uci.edu/ml/datasets/Horse+Colic
+68. Диагностика бобов на предмет заболевания
+http://archive.ics.uci.edu/ml/datasets/Soybean+%28Large%29
+69. Диагностика сердечной аритмии
+http://mlr.cs.umass.edu/ml/datasets/Arrhythmia
+70. Оценка различных стран и их флагов
+http://mlr.cs.umass.edu/ml/datasets/Flags
+ 
+71. Оценка стоимости жилья в Бостоне
+http://mlr.cs.umass.edu/ml/datasets/Housing
+  
+72. Определение родства
+ http://mlr.cs.umass.edu/ml/datasets/Kinship
+ 
+73. Предсказание пожара
+ http://mlr.cs.umass.edu/ml/datasets/Forest+Fires
+ 
+74. Диагностика болезни Паркинсона
+http://mlr.cs.umass.edu/ml/datasets/Parkinsons
+ 
+75. Прогнозирование преступлений в США
+http://mlr.cs.umass.edu/ml/datasets/Communities+and+Crime
+ 
+76. Прогнозирование заболеваний мочевыделительной системы
+http://mlr.cs.umass.edu/ml/datasets/Acute+Inflammations
+ 
+
+
